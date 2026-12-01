@@ -1,0 +1,8 @@
+---
+title: "Página não encontrada"
+description: "O endereço solicitado não foi encontrado."
+---
+
+O endereço solicitado não está disponível. Você pode voltar ao início ou explorar as outras seções do site.
+
+[Início](index.qmd){.btn .btn-primary} [Pesquisa](pesquisa/index.qmd){.btn .btn-outline-primary}

@@ -1,0 +1,55 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - cv.qmd
+    - 404.qmd
+    - pesquisa/index.qmd
+    - pesquisa/projetos/**/index.qmd
+    - blog/index.qmd
+    - blog/posts/**/index.qmd
+
+lang: pt-BR
+
+website:
+  title: "João Vitor Dias Gonçalves"
+  description: "Pesquisa em macroeconomia e finanças, projetos e textos sobre economia."
+  site-url: "https://joaovdiasg.github.io/"
+  draft-mode: gone
+  open-graph: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    left:
+      - href: index.qmd
+        text: Início
+      - href: pesquisa/index.qmd
+        text: Pesquisa
+      - href: blog/index.qmd
+        text: Blog
+      - href: cv.qmd
+        text: Currículo
+      - href: index.qmd#contato
+        text: Contato
+    right:
+      - icon: github
+        href: https://github.com/joaovdiasg
+        aria-label: GitHub
+  page-footer:
+    left: "João Vitor Dias Gonçalves"
+    right: "[GitHub](https://github.com/joaovdiasg) · Feito com [Quarto](https://quarto.org/)"
+
+format:
+  html:
+    theme:
+      - default
+      - assets/styles/theme.scss
+    toc: false
+    code-copy: true
+    html-math-method: mathjax
+    smooth-scroll: false
+
+execute:
+  enabled: false

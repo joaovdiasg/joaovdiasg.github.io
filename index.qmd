@@ -1,0 +1,73 @@
+---
+title: "João Vitor Dias Gonçalves"
+description: "Economista e doutorando na FGV EPGE. Pesquisa em macroeconomia e finanças."
+page-layout: full
+title-block-style: none
+listing:
+  id: recentes
+  contents: blog/posts
+  type: default
+  sort: "date desc"
+  max-items: 3
+  fields: [date, title, description]
+  categories: false
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {.home-wrap}
+::: {.intro}
+::: {.eyebrow}
+MACROECONOMIA & FINANÇAS
+:::
+
+# João Vitor Dias Gonçalves {.home-name}
+
+::: {.intro-subtitle}
+Economista · Doutorando na FGV EPGE
+:::
+
+Sou economista e doutorando em Economia na FGV EPGE. Meus interesses de pesquisa estão em macroeconomia e finanças, com foco em taxas de juros, câmbio, política monetária e fiscal e precificação de ativos.
+
+Atuo como economista na Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), onde trabalho com análise de conjuntura, indicadores econômicos, estudos aplicados e modelos de previsão. Neste site, reúno meus projetos de pesquisa e textos sobre economia.
+
+::: {.profile-links}
+[Currículo](cv.qmd){.btn .btn-primary} [Pesquisa](pesquisa/index.qmd){.btn .btn-outline-primary} [GitHub](https://github.com/joaovdiasg){.profile-github}
+:::
+:::
+
+::: {.home-section}
+## Agenda de pesquisa
+
+::: {.research-item}
+### Taxas zero-beta e dinâmica cambial
+
+Investigo medidas de taxas de juros implícitas em preços de ativos e sua relação com a dinâmica cambial e os diferenciais de juros.
+:::
+
+::: {.research-item}
+### Precificação da dívida pública brasileira
+
+Estudo medidas de valor de mercado e fluxos da dívida pública, com interesse em precificação e sustentabilidade fiscal.
+:::
+
+[Conheça a agenda de pesquisa](pesquisa/index.qmd){.section-link}
+:::
+
+::: {.home-section .recent-posts}
+## Textos recentes
+
+::: {#recentes}
+:::
+
+[Ver todos os textos](blog/index.qmd){.section-link}
+:::
+
+::: {.home-section #contato}
+## Contato
+
+Meu perfil no GitHub reúne códigos e outros materiais que disponibilizo publicamente.
+
+[GitHub · joaovdiasg](https://github.com/joaovdiasg){.section-link}
+:::
+:::

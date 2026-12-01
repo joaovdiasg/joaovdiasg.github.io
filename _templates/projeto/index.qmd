@@ -1,0 +1,19 @@
+---
+title: "Título do projeto"
+description: "Resumo breve."
+categories: [Macroeconomia]
+draft: true
+toc: true
+---
+
+## Pergunta de pesquisa
+
+## Motivação
+
+## Dados e abordagem
+
+## Resultados
+
+## Materiais
+
+<!-- Informe status e coautores apenas quando confirmados. Adicione só links existentes. -->

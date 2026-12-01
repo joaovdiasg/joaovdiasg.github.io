@@ -1,0 +1,13 @@
+project:
+  type: default
+  output-dir: _preview
+  render: [exemplo.qmd]
+lang: pt-BR
+format:
+  html:
+    theme: default
+    html-math-method: mathjax
+    code-copy: true
+    toc: true
+execute:
+  enabled: false

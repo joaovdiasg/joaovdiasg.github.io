@@ -1,0 +1,21 @@
+---
+title: "Título do texto"
+description: "Descrição breve do texto."
+categories: [Macroeconomia]
+draft: true
+toc: true
+---
+
+## Introdução
+
+Apresente a pergunta e a motivação.
+
+## Análise
+
+Desenvolva o argumento e apresente dados ou figuras, quando disponíveis.
+
+## Considerações finais
+
+Resuma os principais pontos e limitações.
+
+<!-- Acrescente date: YYYY-MM-DD no YAML quando for publicar. Remova draft: true. -->

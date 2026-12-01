@@ -1,0 +1,42 @@
+---
+title: "Exemplo técnico de revisão"
+bibliography: referencias.bib
+---
+
+Esta é uma demonstração de formatação, não uma análise ou um resultado de pesquisa do autor.
+
+## Equações
+
+Se $r_t$ é a taxa real de juros, uma representação didática é:
+
+$$
+1+r_t=\frac{1+i_t}{1+\pi_{t+1}}.
+$$
+
+## Citação
+
+Um exemplo de referência de economia financeira é @cochrane2005.
+
+## Tabela ilustrativa
+
+::: {.table-responsive}
+| Período | Indicador A | Indicador B | Indicador C | Indicador D | Indicador E |
+|---|---:|---:|---:|---:|---:|
+| Exemplo 1 | 1,0 | 1,7 | 2,7 | 1,2 | 1,4 |
+| Exemplo 2 | 2,0 | 2,1 | 3,1 | 2,0 | 2,9 |
+:::
+
+## Figura
+
+![Traçado abstrato ascendente, criado apenas para demonstrar a apresentação de figuras.](figura.svg){fig-alt="Traçado abstrato ascendente, sem dados reais." width="80%"}
+
+## Código
+
+```julia
+taxa_real(i, π) = (1 + i) / (1 + π) - 1
+```
+
+## Referências
+
+::: {#refs}
+:::

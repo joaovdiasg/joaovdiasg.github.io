@@ -1,0 +1,22 @@
+---
+title: "Juros, aluguéis e Airbnb no Rio de Janeiro"
+description: "Uma proposta de investigação sobre juros, preços de aluguel e locação de curta duração."
+categories: [Economia brasileira]
+draft: true
+---
+
+## A pergunta
+
+Como os movimentos das taxas de juros se relacionam com os preços dos aluguéis residenciais no Rio de Janeiro? A difusão da locação de curta duração pode se somar a essa dinâmica, ao alterar o uso de parte dos imóveis disponíveis.
+
+## Dados
+
+Para uma análise inicial, seria necessário reunir séries de preços de aluguel e venda de imóveis, taxas de juros, inflação e, se houver medidas comparáveis ao longo do tempo, informações sobre a atividade de hospedagem de curta duração.
+
+## Estratégia exploratória
+
+Uma primeira etapa seria comparar a evolução dessas séries em termos reais e estudar diferenças entre períodos e regiões da cidade, verificando a sensibilidade a diferentes medidas de juros e controles macroeconômicos.
+
+## Limitações
+
+Mudanças simultâneas na demanda por moradia, renda, turismo e oferta imobiliária dificultam atribuir causalidade a um único fator. Uma análise exploratória não permite, por si só, identificar o efeito causal das taxas de juros ou da locação de curta duração.

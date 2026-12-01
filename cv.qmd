@@ -1,0 +1,102 @@
+---
+title: "Currículo"
+description: "Formação, experiência profissional e competências de João Vitor Dias Gonçalves."
+---
+
+::: {.cv-intro}
+João Vitor Dias Gonçalves · Economista e doutorando em Economia
+:::
+
+## Formação acadêmica
+
+::: {.cv-entry}
+### Doutorado Acadêmico em Economia · FGV EPGE
+
+::: {.entry-meta}
+Em andamento · Previsão de conclusão: 2028
+:::
+
+Bolsista CNPq.
+:::
+
+::: {.cv-entry}
+### Mestrado Acadêmico em Economia · FGV EPGE
+
+::: {.entry-meta}
+Março de 2024
+:::
+
+Bolsista CNPq. Trabalho final: *Habits, Term Structure and the Forward Premium Puzzle*.
+:::
+
+::: {.cv-entry}
+### Bacharelado em Ciências Econômicas · UFRJ
+
+::: {.entry-meta}
+2021
+:::
+
+Trabalho final: *O que o estado da economia nos diz sobre a estrutura a termo da curva de juros?*
+:::
+
+## Experiência
+
+::: {.cv-entry}
+### Economista · CNC
+
+::: {.entry-meta}
+Setembro de 2024 – presente
+:::
+
+Responsável pelas previsões macroeconômicas da instituição e pela análise de eventos econômicos nacionais e internacionais relevantes para o setor de comércio.
+:::
+
+::: {.cv-entry}
+### Monitor · FGV EPGE
+
+::: {.entry-meta}
+Maio – julho de 2025
+:::
+
+Disciplina Renda Fixa e Gerenciamento de Risco, Mestrado Profissional.
+:::
+
+::: {.cv-entry}
+### Consultoria · FGV EPGE
+
+::: {.entry-meta}
+Agosto – dezembro de 2024
+:::
+
+Projeto de precificação de cursos de educação executiva da FGV.
+:::
+
+::: {.cv-entry}
+### Grupo de pesquisa em Conjuntura Econômica · UFRJ
+
+::: {.entry-meta}
+Agosto de 2020 – dezembro de 2021
+:::
+
+Cobertura de câmbio e fluxos de investimento estrangeiro em parceria com o Instituto COPPEAD.
+:::
+
+::: {.cv-entry}
+### Bolsista de iniciação científica · CNPq
+
+::: {.entry-meta}
+Maio – dezembro de 2017
+:::
+
+Assistência de pesquisa sobre dinâmica do emprego e das empresas, com foco na manipulação de dados e decomposição do crescimento da produtividade brasileira.
+:::
+
+## Competências e idiomas
+
+- **Computação:** Julia, R e Microsoft Office (avançado).
+- **Idiomas:** inglês (fluente), alemão e espanhol (intermediários).
+- **Intercâmbio:** Freie Universität Berlin, primeiro semestre de 2020.
+
+## Links
+
+[GitHub · joaovdiasg](https://github.com/joaovdiasg)

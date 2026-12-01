@@ -1,0 +1,35 @@
+---
+title: "Pesquisa"
+description: "Minha agenda de pesquisa em macroeconomia, finanças e precificação de ativos."
+listing:
+  id: trabalhos
+  contents: projetos
+  type: default
+  fields: [title, description, categories]
+  sort-ui: false
+  filter-ui: false
+  categories: false
+---
+
+Minha agenda de pesquisa está na interseção entre macroeconomia e finanças. Tenho interesse particular no papel das taxas de juros nos preços de ativos, no câmbio e nas interações entre política monetária e fiscal.
+
+## Linhas de pesquisa
+
+::: {.research-item}
+### Taxas zero-beta e dinâmica cambial
+
+Investigação de taxas de juros implícitas em preços de ativos e de sua relação com o comportamento do câmbio e os diferenciais de juros entre países.
+:::
+
+::: {.research-item}
+### Precificação da dívida pública brasileira
+
+Estudo de medidas de valor de mercado e fluxos da dívida pública, com interesse na precificação dos títulos e na sustentabilidade fiscal.
+:::
+
+::: {.published-research}
+## Trabalhos e materiais
+
+::: {#trabalhos}
+:::
+:::

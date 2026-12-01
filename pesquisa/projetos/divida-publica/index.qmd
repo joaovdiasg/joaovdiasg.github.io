@@ -1,0 +1,19 @@
+---
+title: "Precificação da dívida pública brasileira"
+description: "Estudo de medidas de valor de mercado e fluxos da dívida pública e suas aplicações à sustentabilidade fiscal."
+categories: [Macroeconomia, Política fiscal]
+draft: true
+toc: true
+---
+
+## Pergunta de pesquisa
+
+Como a composição, os vencimentos e a estrutura a termo de juros influenciam a avaliação a mercado da dívida pública brasileira?
+
+## Motivação
+
+O valor de mercado dos títulos públicos e os fluxos futuros da dívida oferecem perspectivas complementares às medidas usuais de estoque. A análise dessas medidas pode contribuir para a compreensão da transmissão da política monetária e da dinâmica fiscal.
+
+## Abordagem
+
+A proposta é trabalhar com informações sobre os títulos, vencimentos e fluxos da dívida pública, em conjunto com curvas de juros e preços de mercado. A metodologia de tratamento dos dados e precificação será detalhada após revisão do trabalho.

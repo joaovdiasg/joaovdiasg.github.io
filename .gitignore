@@ -1,0 +1,13 @@
+/_site/
+/.quarto/
+/_freeze/
+/_docs/qa/_preview/
+/_docs/qa/.quarto/
+/.Rproj.user/
+.DS_Store
+Thumbs.db
+*.tmp
+*.docx
+*.qmd~
+
+**/*.quarto_ipynb

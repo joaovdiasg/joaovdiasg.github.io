@@ -1,0 +1,21 @@
+---
+title: "Taxas zero-beta e dinâmica cambial"
+description: "Investigação de medidas de juros implícitas em preços de ativos e de sua relação com o câmbio e diferenciais de juros."
+categories: [Macroeconomia, Finanças internacionais]
+draft: true
+toc: true
+---
+
+## Pergunta de pesquisa
+
+Em que medida uma taxa zero-beta, estimada a partir de preços de ativos, ajuda a compreender a relação entre juros e câmbio?
+
+## Motivação
+
+A relação entre diferenciais de juros e movimentos cambiais é central em finanças internacionais. Comparar diferentes medidas de juros pode ajudar a entender quais componentes das taxas observadas estão associados à dinâmica das moedas.
+
+## Abordagem
+
+A proposta é comparar estimativas de taxas zero-beta com medidas convencionais de juros e estudar suas relações com as taxas de câmbio à vista e a termo. Uma taxa implícita em um modelo não deve ser automaticamente interpretada como um ativo seguro negociável ou uma taxa disponível para arbitragem.
+
+O desenho empírico, a seleção das séries e a interpretação das estimativas serão detalhados após revisão do trabalho.

@@ -27,7 +27,7 @@ MACROECONOMIA & FINANÇAS
 Economista · Doutorando na FGV EPGE
 :::
 
-Sou economista e doutorando em Economia na FGV EPGE. Meus interesses de pesquisa estão em macroeconomia e finanças, com foco em taxas de juros, câmbio, política monetária e fiscal e precificação de ativos.
+Sou economista e doutorando em Economia na FGV EPGE. Meus interesses de pesquisa estão em macroeconomia e finanças, com foco política monetária e fiscal e precificação de ativos.
 
 Atuo como economista na Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), onde trabalho com análise de conjuntura, indicadores econômicos, estudos aplicados e modelos de previsão. Neste site, reúno meus projetos de pesquisa e textos sobre economia.
 
@@ -48,7 +48,13 @@ Investigo medidas de taxas de juros implícitas em preços de ativos e sua rela�
 ::: {.research-item}
 ### Precificação da dívida pública brasileira
 
-Estudo medidas de valor de mercado e fluxos da dívida pública, com interesse em precificação e sustentabilidade fiscal.
+Busco analisar a sustentabilidade da dívida pública brasileira. Para isso estou construindo uma base da dívida a valor de mercado.
+:::
+
+::: {.research-item}
+### Modelo semiparamétrico de choques monetários
+
+Estimação de choques monetários usando um modelo semiparamétrico estimado por Double/Debiased Machine Learning (DML).
 :::
 
 [Conheça a agenda de pesquisa](pesquisa/index.qmd){.section-link}
@@ -69,5 +75,7 @@ Estudo medidas de valor de mercado e fluxos da dívida pública, com interesse e
 Meu perfil no GitHub reúne códigos e outros materiais que disponibilizo publicamente.
 
 [GitHub · joaovdiasg](https://github.com/joaovdiasg){.section-link}
+
+joaovdiasg@yahoo.com.br
 :::
 :::

@@ -20,7 +20,7 @@ Copie `_templates/projeto/` para `pesquisa/projetos/<slug>/`. Atualize título, 
 
 ## Currículo e foto
 
-Atualize `cv.qmd` com informações verificadas. Quando houver um PDF destinado à divulgação, salve como `files/curriculo.pdf` e inclua um link para ele no topo da página. Caso seja fornecido um retrato, adicione-o em `assets/images/retrato.jpg` com texto alternativo e limite a largura a cerca de 220 px no desktop. Não use a cópia original em Word nem contatos pessoais automaticamente.
+Atualize `cv.qmd` com informações verificadas. Quando houver um PDF destinado à divulgação, salve como `files/CV_Joao_Vitor_Goncalves.pdf` e inclua um link para ele no topo da página. Caso seja fornecido um retrato, adicione-o em `assets/images/retrato.jpg` com texto alternativo e limite a largura a cerca de 220 px no desktop. Não use a cópia original em Word nem contatos pessoais automaticamente.
 
 ## GitHub Pages
 

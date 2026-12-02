@@ -30,7 +30,7 @@ website:
       - href: blog/index.qmd
         text: Blog
       - href: cv.qmd
-        text: Currículo
+        text: CV
       - href: index.qmd#contato
         text: Contato
     right:
